@@ -1,0 +1,13 @@
+{
+  "name": "radar",
+  "version": "1.0.0",
+  "description": "Ask which of your Claude Code sessions are waiting on you. /radar lists this project's sessions: waiting on a permission prompt or your input, working, or idle. Uses Claude Code's own session list; keeps nothing.",
+  "author": {
+    "name": "Akash Kumar",
+    "url": "https://github.com/AkashShivanand"
+  },
+  "homepage": "https://github.com/AkashShivanand/radar",
+  "repository": "https://github.com/AkashShivanand/radar",
+  "license": "MIT",
+  "keywords": ["sessions", "status", "permissions", "multi-session", "agents"]
+}

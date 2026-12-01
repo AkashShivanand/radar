@@ -1,0 +1,14 @@
+{
+  "name": "radar",
+  "description": "radar: ask which of your Claude Code sessions are waiting on you.",
+  "owner": {
+    "name": "Akash Kumar"
+  },
+  "plugins": [
+    {
+      "name": "radar",
+      "source": "./",
+      "description": "Ask which of your Claude Code sessions are waiting on you."
+    }
+  ]
+}
