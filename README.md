@@ -49,7 +49,7 @@ claude plugin install radar --marketplace AkashShivanand/radar
 
 Needs Claude Code 2.1.331 or later.
 
-## Use it
+## Use it: three examples
 
 | Type | You get |
 |---|---|
@@ -71,7 +71,8 @@ command for you; that choice stays yours.
 
 ## What it reads, runs and keeps
 
-This is the whole list.
+This is the whole list. The full [privacy policy](PRIVACY.md) says the same in more
+detail.
 
 | | |
 |---|---|
@@ -102,6 +103,8 @@ This is the whole list.
 
 Built and looked after by [Akash Kumar](https://github.com/AkashShivanand), as time
 allows. Questions and bugs: [open an issue](https://github.com/AkashShivanand/radar/issues).
+Security problems: report them privately, as [SECURITY.md](SECURITY.md) explains.
+[Privacy policy](PRIVACY.md).
 
 Tested with Claude Code 2.1.331 and 2.1.332 on macOS, in real sessions.
 

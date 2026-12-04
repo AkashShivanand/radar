@@ -8,6 +8,13 @@
   },
   "homepage": "https://github.com/AkashShivanand/radar",
   "repository": "https://github.com/AkashShivanand/radar",
+  "privacyPolicyUrl": "https://github.com/AkashShivanand/radar/blob/main/PRIVACY.md",
   "license": "MIT",
-  "keywords": ["sessions", "status", "permissions", "multi-session", "agents"]
+  "keywords": [
+    "sessions",
+    "status",
+    "permissions",
+    "multi-session",
+    "agents"
+  ]
 }
